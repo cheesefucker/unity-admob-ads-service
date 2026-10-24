@@ -1,0 +1,21 @@
+{
+  "name": "com.larje.ads-admob",
+  "version": "0.1.0",
+  "displayName": "Larje Ads AdMob",
+  "description": "Google AdMob provider for Larje Core IAdsService: banner (anchored adaptive), interstitial with cooldown, rewarded (UniTask<bool>), app open on start and resume, retrying loads, no-ads mode. Zenject installer replaces the simulated ads service.",
+  "unity": "6000.3",
+  "author": {
+    "name": "cheesefucker",
+    "email": "58228530+cheesefucker@users.noreply.github.com",
+    "url": "https://github.com/cheesefucker"
+  },
+  "dependencies": {
+    "com.larje.core": "0.1.0"
+  },
+  "keywords": [
+    "larje",
+    "ads",
+    "admob",
+    "monetization"
+  ]
+}
